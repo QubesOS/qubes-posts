@@ -5,8 +5,6 @@ categories: articles
 author: Marta Marczykowska-Górecka
 ---
 
-# Qubes OS User Survey 2026
-
 In June and July this year (2026, for anyone reading this in the post-apocalyptic future) I conducted a Qubes OS User Survey on behalf of the entire Qubes OS team. The response was absolutely amazing: 1 855 participants completed the survey, of whom 1 322 were current Qubes OS users (referred to below as Current Users), 284 former Qubes OS users (Former Users) and 249 people who haven't (yet) used Qubes OS (Non-Users). This is a slightly smaller number than during our last survey in 2020, when about 2 100 participants filled out the survey, but that time, there were only 1 130 current Qubes OS users – and 2020 was not exactly a typical year, with many more people interested in just filling out surveys online due to limited other available entertainment.
 
 ![Pie chart of survey participants by user group](/attachment/posts/survey2026_chart_1.png)
@@ -170,7 +168,7 @@ Similarly to the previous question, the answers were encoded in broad categories
 | hardware compatibility | 29 (12%) | difficult to find compatible hardware, problems with drivers or various devices (excluding suspend problems) |
 | performance            | 19 (8%)  | bad system performance, resource consumption, RAM demands                                                    |
 
-GPU acceleration is by and large the biggest problem for Current Users. The runner-up (performance problems) might partially be related, but also includes issues such as high RAM consumption, high CPU temperatures and bad battery life. The current sorry state of the global supply chain means that hardware compatibility issues (a problem mentioned across all user groups) are exacerbated. All other problems, while important, pale in comparison to GPU / performance / hardware compatibility. There is some positive development with regard to GPU acceleration (<https://media.ccc.de/v/qubesos26-110896-virtio-gpu-is-coming-to> ), so there is hope for improvement in this area. Still, hardware remains one of the key barriers to Qubes OS accessibility.
+GPU acceleration is by and large the biggest problem for Current Users. The runner-up (performance problems) might partially be related, but also includes issues such as high RAM consumption, high CPU temperatures and bad battery life. The current sorry state of the global supply chain means that hardware compatibility issues (a problem mentioned across all user groups) are exacerbated. All other problems, while important, pale in comparison to GPU / performance / hardware compatibility. There is some positive development with regard to GPU acceleration (<https://media.ccc.de/v/qubesos26-110896-virtio-gpu-is-coming-to>), so there is hope for improvement in this area. Still, hardware remains one of the key barriers to Qubes OS accessibility.
 
 And when it comes to the other problems, there is also some hope.
 
@@ -221,7 +219,7 @@ Similarly to the previous question, the answers were encoded in broad categories
 | better UX              | 12 (5%)  | generally better user experience                              |
 | hardware compatibility | 10 (4%)  | better hardware compatibility with a wider range of computers |
 
-Many topics mentioned in the wishlist are mirrored by the dislikes mentioned in the section above – and as said there, there is hope for improvement. A particularly important topic that wasn’t discussed above is the need for a better setup experience: very many Current Users would like setting up all sorts of useful features to be less painful. We completely agree (and there is work happening on the topic, see https://media.ccc.de/v/qubesos26-110886-design-session-meta-app). We also hope that support for KDE will improve (especially with Wayland integration proceeding) and UX will consistently become better and better.
+Many topics mentioned in the wishlist are mirrored by the dislikes mentioned in the section above – and as said there, there is hope for improvement. A particularly important topic that wasn’t discussed above is the need for a better setup experience: very many Current Users would like setting up all sorts of useful features to be less painful. We completely agree (and there is work happening on the topic, see <https://media.ccc.de/v/qubesos26-110886-design-session-meta-app>). We also hope that support for KDE will improve (especially with Wayland integration proceeding) and UX will consistently become better and better.
 
 Some ideas mentioned by survey participants merit mention:
 
