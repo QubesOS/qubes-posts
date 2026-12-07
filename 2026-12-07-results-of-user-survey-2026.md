@@ -3,6 +3,7 @@ layout: post
 title: Results of Qubes OS User Survey 2026
 categories: articles
 author: Marta Marczykowska-Górecka
+image: /attachment/posts/survey2026_chart_17.png
 ---
 
 In June and July this year (2026, for anyone reading this in the post-apocalyptic future) I conducted a Qubes OS User Survey on behalf of the entire Qubes OS team. The response was absolutely amazing: 1 855 participants completed the survey, of whom 1 322 were current Qubes OS users (referred to below as Current Users), 284 former Qubes OS users (Former Users) and 249 people who haven't (yet) used Qubes OS (Non-Users). This is a slightly smaller number than during our last survey in 2020, when about 2 100 participants filled out the survey, but that time, there were only 1 130 current Qubes OS users – and 2020 was not exactly a typical year, with many more people interested in just filling out surveys online due to limited other available entertainment.
