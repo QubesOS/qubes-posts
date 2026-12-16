@@ -9,8 +9,9 @@ The security of Qubes OS **is affected**.
 
 ## Changelog
 
-2026-12-15: The original version of this announcement was published. At the time, it listed all XSAs that had been released on 2026-12-15.
-2026-12-16: This announcement was updated to include [XSA-552](https://xenbits.xen.org/xsa/advisory-552.html), which was a separate, uncoordinated XSA that had been released later on the same day (2026-12-15), after the original batch of XSAs had been released and after the original version of this announcement had been published. 
+**2026-12-15:** The original version of this announcement was published. At the time, it listed all XSAs that had been released on 2026-12-15.
+
+**2026-12-16:** This announcement was updated to include [XSA-552](https://xenbits.xen.org/xsa/advisory-552.html), which was a separate, uncoordinated XSA that had been released later on the same day (2026-12-15), after the original batch of XSAs had been released and after the original version of this announcement had been published. 
 
 ## XSAs that DO affect the security of Qubes OS
 
