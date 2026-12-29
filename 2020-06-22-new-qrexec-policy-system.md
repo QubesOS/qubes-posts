@@ -205,7 +205,7 @@ syntax errors.
 ### New column syntax
 
 *The full specification can be found
-[here](https://github.com/QubesOS/qubes-core-qrexec/blob/master/Documentation/multifile-policy.markdown).*
+[here](https://github.com/QubesOS/qubes-core-qrexec/blob/master/doc/multifile-policy.markdown).*
 
 Old policy files had three columns: source qube, target qube, and action
 (allow/deny/ask with optional arguments). Because the new policy format
