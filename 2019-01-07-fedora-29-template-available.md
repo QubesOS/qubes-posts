@@ -33,4 +33,4 @@ done in dom0 either with the [Qubes Template Manager] or with the
 [upgrading from Fedora 28 to 29]: /doc/template/fedora/upgrade-28-to-29/
 [Minimal]: /doc/templates/fedora-minimal/
 [Qubes Template Manager]: https://doc.qubes-os.org/en/latest/user/templates/templates.html#switching
-[`qvm-prefs`]: https://dev.qubes-os.org/projects/core-admin-client/en/latest/manpages/qvm-prefs.html
+[`qvm-prefs`]: https://doc.qubes-os.org/projects/core-admin-client/en/latest/manpages/qvm-prefs.html
